@@ -1,4 +1,4 @@
-# Mantyx
+# MANTYX
 
 **Agent Operating System** — a platform to build, run, and connect agents.
 
